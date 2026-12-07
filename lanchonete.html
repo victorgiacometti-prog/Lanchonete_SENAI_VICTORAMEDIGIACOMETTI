@@ -8,9 +8,18 @@
 
 <body>
     <script>
-        var precoCoxinha = 7;
-        var precoSuco = 6;
-        var precoPaoQueijo = 3.5;
+        let precoCoxinha = 7;
+        let precoSuco = 6;
+        let precoPaoQueijo = 3.5;
+
+        function pulaLinha(){
+            document.write("<br>");
+        }
+
+        function mostra(frase){
+            document.write(frase);
+            pulaLinha();
+        }
 
         function calculaSubtotal(preco, quantidade){
             return preco * quantidade;
@@ -24,14 +33,7 @@
             return valorPago - valorTotal;
         }
 
-        function pulaLinha(){
-            document.write("<br>");
-        }
-
-        function mostra(frase){
-            document.write(frase);
-            pulaLinha();
-        }
+        
 
         let nomeCliente = prompt("Informe seu nome");
 
